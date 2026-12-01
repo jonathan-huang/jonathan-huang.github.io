@@ -1,0 +1,53 @@
+/* The opening screen contains only the profile, below the fixed header. */
+.home-landing #main:not(.hasCover) {
+    padding-top: var(--site-header-height);
+}
+html.home-scroll {
+    scroll-padding-top: var(--site-header-height);
+}
+.home-landing .post-content { margin-top: 0; overflow: clip; }
+.home-profile {
+    position: relative;
+    isolation: isolate;
+    color: #fff;
+    box-sizing: border-box;
+    min-height: calc(100vh - var(--site-header-height));
+    min-height: calc(100svh - var(--site-header-height));
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 48px 0;
+}
+.home-profile::before {
+    content: '';
+    position: absolute;
+    z-index: -1;
+    inset-block: 0;
+    left: calc(50% - 50vw);
+    width: 100vw;
+    background: linear-gradient(rgba(0, 0, 0, .25), rgba(0, 0, 0, .25)),
+        url('/images/cover/dark_leaves_mint.jpg') center / cover no-repeat;
+}
+.home-profile h2,
+.home-profile strong,
+.home-profile a,
+.home-profile a:visited { color: #fff; }
+.home-profile a { text-decoration: underline; text-underline-offset: 4px; }
+.home-profile a:hover { color: #d3f5e4; }
+.home-profile a:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
+.home-profile h2 { margin-top: 0; }
+.home-profile p:last-child { margin-bottom: 0; }
+.home-narrative {
+    padding-top: 40px;
+    padding-bottom: 24px;
+}
+@media (prefers-reduced-motion: reduce) {
+    html.home-scroll { scroll-behavior: auto; }
+}
+@media print {
+    .home-landing #main:not(.hasCover) { padding-top: 0; }
+    .home-profile { min-height: 0; padding: 0; }
+    .home-profile::before { display: none; }
+    .home-profile, .home-profile h2, .home-profile strong,
+    .home-profile a, .home-profile a:visited { color: #222; }
+}

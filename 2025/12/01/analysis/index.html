@@ -9,6 +9,7 @@
     <title>Introduction to Analysis - Jonathan Huang&#39;s website</title>
     <meta name="author" content="Jonathan Huang">
     
+    
         <meta name="keywords" content="Jonathan Huang, Shao-Kai,tranquilpeak,hexo,">
     
     
@@ -52,6 +53,10 @@
 
     <!--STYLES END-->
     
+<link rel="stylesheet" href="/assets/css/navigation.css">
+
+    
+    
     <script async src="https://www.googletagmanager.com/gtag/js?id=G-YN23QQVTZ8"></script>
     <script>
         window.dataLayer = window.dataLayer || [];
@@ -71,42 +76,50 @@
 
 <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/hexo-math@4.0.0/dist/style.css">
 <!-- hexo injector head_end end --></head>
+
     <body>
         <div id="blog">
-            <!-- Define author's picture -->
-
-
-    
-        
-            
-        
-    
-
-<header id="header" data-behavior="4">
-    <i id="btn-open-sidebar" class="fa fa-lg fa-bars"></i>
+            <header id="header" data-behavior="5">
+    <button id="btn-open-sidebar" type="button" aria-label="Open sidebar"><i class="fa fa-lg fa-bars" aria-hidden="true"></i></button>
     <div class="header-title">
-        <a
-            class="header-title-link"
-            href="/"
-            aria-label=""
-        >
-            Jonathan Huang&#39;s website
-        </a>
-        <button id="header-lang-btn" onclick="window.toggleLanguage()" style="margin-left: 20px; padding: 2px 8px; background: rgba(255,255,255,0.2); border: 1px solid rgba(255,255,255,0.5); color: #fff; border-radius: 3px; cursor: pointer; font-size: 0.8em; vertical-align: middle;">EN / 繁</button>
+        <a class="header-title-link" href="/introduction/">Jonathan Huang&#39;s website</a>
+        <button id="header-lang-btn" type="button" onclick="window.toggleLanguage()" aria-label="Switch between English and Traditional Chinese">EN / 中文</button>
     </div>
     
-        
-            <a
-                class="header-right-picture "
-                href="#about"
-                aria-label="Open the link: /#about"
-            >
-        
-        
-            <img class="header-picture" src="/images/me.jpg" alt="Author&#39;s picture"/>
-        
+<nav class="top-navigation" aria-label="Main navigation">
+    
+        <a href="/introduction/">
+            <i class="fa fa-home" aria-hidden="true"></i>
+            <span class="lang-en">Home</span>
+            <span class="lang-tw" style="display: none;">首頁</span>
         </a>
     
+        <a href="/" aria-current="page">
+            <i class="fa fa-pen" aria-hidden="true"></i>
+            <span class="lang-en">Blog</span>
+            <span class="lang-tw" style="display: none;">部落格</span>
+        </a>
+    
+        <a href="/research/">
+            <i class="fa fa-microscope" aria-hidden="true"></i>
+            <span class="lang-en">Research</span>
+            <span class="lang-tw" style="display: none;">研究</span>
+        </a>
+    
+        <a href="/publications/">
+            <i class="fa fa-book" aria-hidden="true"></i>
+            <span class="lang-en">Publications</span>
+            <span class="lang-tw" style="display: none;">學術著作</span>
+        </a>
+    
+        <a href="/cv/">
+            <i class="fa fa-file-alt" aria-hidden="true"></i>
+            <span class="lang-en">CV</span>
+            <span class="lang-tw" style="display: none;">履歷</span>
+        </a>
+    
+</nav>
+
 </header>
 
             <!-- Define author's picture -->
@@ -116,7 +129,7 @@
         
     
 
-<nav id="sidebar" data-behavior="4">
+<nav id="sidebar" data-behavior="5">
     <div style="position: absolute; top: 15px; left: 15px; z-index: 10;">
         <button id="lang-switch-btn" onclick="window.toggleLanguage()" style="padding: 4px 8px; background: transparent; border: 1px solid #9e9e9e; color: #9e9e9e; border-radius: 4px; cursor: pointer; font-size: 0.8em; transition: all 0.2s; display: flex; align-items: center; gap: 5px;" onmouseover="this.style.color='#fff'; this.style.borderColor='#fff'" onmouseout="this.style.color='#9e9e9e'; this.style.borderColor='#9e9e9e'">
             <i class="fa fa-globe"></i>
@@ -283,14 +296,14 @@
             text-center
             post-header-cover--full"
      style="background-image:url('/images/cover/stone_weierstrass.jpg');"
-     data-behavior="4">
+     data-behavior="5">
     
 </div>
 
 
 
 
-            <div id="main" data-behavior="4"
+            <div id="main" data-behavior="5"
                  class="hasCover
                         hasCoverMetaOut
                         hasCoverCaption">
@@ -300,7 +313,9 @@
         <span class="post-header-cover-caption caption">Snippet from the proof of the Stone-Weierstrass Theorem</span>
     
     
-        <div class="post-header main-content-wrap text-center">
+        
+<div class="post-header main-content-wrap text-center">
+    
     
         <h1 class="post-title">
             <span class="lang-en">Introduction to Analysis</span>
@@ -308,7 +323,9 @@
         </h1>
     
     
+    
 </div>
+
 
     
     <div class="post-content markdown">
@@ -524,6 +541,7 @@ if (savedLang) {
 <script src="/assets/js/script-xty5irhzds6ed8m1kzql6qom9c1tf8mqcxyp2shn6olxqntwmxemzal7aqjq.min.js"></script>
 
 <!--SCRIPTS END-->
+
 
 
 
