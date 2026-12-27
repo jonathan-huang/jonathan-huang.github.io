@@ -62,6 +62,7 @@
 }
 #header .top-navigation a {
     display: flex;
+    flex-shrink: 0;
     align-items: center;
     gap: 6px;
     white-space: nowrap;
@@ -83,13 +84,13 @@
 #main:not(.hasCover) { padding-top: calc(var(--site-header-height) + 20px); }
 .post-header-cover { margin-top: var(--site-header-height); }
 html { scroll-padding-top: calc(var(--site-header-height) + 20px); }
-/* Keep all five tabs usable on small screens without shrinking their text. */
-@media (max-width: 1000px) {
+/* Keep navigation tabs usable on small screens without shrinking their text. */
+@media (max-width: 1200px) {
     :root { --site-header-height: 120px; }
     #header { flex-wrap: wrap; gap: 0; padding: 0 16px; }
     #header .header-title { width: 100%; height: 64px; padding-left: 40px; box-sizing: border-box; }
     #header #btn-open-sidebar { height: 64px; }
-    #header .top-navigation { height: 56px; width: 100%; gap: 20px; }
+    #header .top-navigation { height: 56px; width: 100%; gap: 20px; justify-content: flex-start; overflow-x: auto; }
 }
 @media (max-width: 540px) {
     #header { padding: 0 10px; }
